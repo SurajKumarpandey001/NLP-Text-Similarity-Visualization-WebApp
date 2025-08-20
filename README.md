@@ -49,7 +49,7 @@ project/ │ ├── app.py # Main Flask App ├── templates/ │ └─�
 ### Clone the Repository
 
 
-git clone https://github.com/ChAtulKumarPrusty/NLP-Text-Similarity-Visualization-WebApp.git
+git clone https://github.com/SurajKumarpandey001/NLP-Text-Similarity-Visualization-WebApp.git
 cd NLP-Text-Similarity-Visualization-WebApp\
 
 Install Dependencies
@@ -84,7 +84,7 @@ static/similarities.csv – Cosine, BERT, SBERT, LSTM similarity
 static/correlation.csv – Pearson, Spearman, RMSE correlations
 
 👨‍💻 Authors
-Atul Kumar Prusty  
+Suraj Kumar
 
 
 Let me know if you want me to generate a `requirements.txt` file too, or add a GitHub Actions workflow for automatic deployment.
